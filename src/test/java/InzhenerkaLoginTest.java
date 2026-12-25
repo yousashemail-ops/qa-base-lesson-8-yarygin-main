@@ -3,6 +3,8 @@ import com.codeborne.selenide.Selenide;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 import org.openqa.selenium.By;
+import com.codeborne.selenide.junit5.ScreenShooterExtension;
+import org.junit.jupiter.api.extension.RegisterExtension;
 
 import java.io.FileInputStream;
 import java.io.IOException;
@@ -12,6 +14,10 @@ import static com.codeborne.selenide.Condition.text;
 import static com.codeborne.selenide.Selenide.*;
 
 public class InzhenerkaLoginTest {
+    @RegisterExtension
+    static ScreenShooterExtension screenShooter =
+            new ScreenShooterExtension(true); // true = скриншоты даже для успешных тестов
+
     @BeforeAll
     public static void setUp() {
         Properties properties = new Properties();
