@@ -44,7 +44,7 @@ public class InzhenerkaLoginTest {
         $("#username").setValue("admin");
 
         // Ввод пароля
-        $(By.name("password")).setValue("admin123");
+        $(By.name("password")).setValue("admin1234");
         $("button[type='submit']").shouldHave(text("Войти"));
         // Нажатие кнопки входа
         $("button[type='submit']").click();
