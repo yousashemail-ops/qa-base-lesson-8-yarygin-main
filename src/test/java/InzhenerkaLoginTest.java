@@ -47,7 +47,7 @@ public class InzhenerkaLoginTest {
         $(By.name("password")).setValue("admin1234");
         $("button[type='submit']").shouldHave(text("Войти"));
         // Нажатие кнопки входа
-        $("button[type='submit1']").click();
+        $("button[type='submit']").click();
 
         // Выход из системы
         $(By.xpath("//a[text()=\"gdfhd\"]")).exists();
